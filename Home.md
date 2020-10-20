@@ -14,3 +14,6 @@ As a matter of fact, the project has been started as an inception project and th
 
 ![https://github.com/Journal-AI/contextually-organising-maps/raw/main/output.gif](https://github.com/Journal-AI/contextually-organising-maps/raw/main/output.gif)
 
+**REFERENCES**
+
+[Reference Articles](https://github.com/Journal-AI/contextually-organising-maps/wiki/Reference-Articles)
